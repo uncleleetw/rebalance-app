@@ -1,10 +1,6 @@
 {
   "records": [
     {
-      "date": "2026-09-10",
-      "total_score": 6
-    },
-    {
       "date": "2026-09-11",
       "total_score": 6
     },
@@ -358,6 +354,10 @@
     },
     {
       "date": "2026-12-09",
+      "total_score": 7
+    },
+    {
+      "date": "2026-12-10",
       "total_score": 7
     }
   ]
